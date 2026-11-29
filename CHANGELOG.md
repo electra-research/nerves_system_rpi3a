@@ -12,6 +12,14 @@ follows:
    releases, and Linux kernel updates. They're also made to fix bugs and add
    features to the build infrastructure.
 
+## v2.2.4-electra.1
+
+Electra fork of upstream v2.2.4.
+
+* Changes
+  * Add openocd, for flashing our STM microcontroller
+  * Add iperf3 and iw, for wifi debugging
+
 ## v2.2.4
 
 This is an Erlang security and bug fix release.
